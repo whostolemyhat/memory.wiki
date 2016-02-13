@@ -10,7 +10,7 @@ The Application does not obtain any data of any kind.
 - No third-parties collect information via the app.
 
 ## Changes
-This Privacy Policy may be updated from time to time for any reason. We will notify you of any changes to our Privacy Policy by posting the new Privacy Policy here. Consult this page regularly for any changes, as continued use is deemed approval of all changes. You can check the history of this policy by clicking here.
+This Privacy Policy may be updated from time to time for any reason. We will notify you of any changes to our Privacy Policy by posting the new Privacy Policy here. Consult this page regularly for any changes, as continued use is deemed approval of all changes. You can check the history of this policy by [clicking here](https://github.com/whostolemyhat/memory/wiki/Privacy-Policy/_history).
 
 
 ## Your Consent
